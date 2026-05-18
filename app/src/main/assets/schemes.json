@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ab-pmjay",
+    "name": "Ayushman Bharat PM-JAY",
+    "shortDescription": "Health insurance support for economically weaker families for secondary and tertiary care.",
+    "documents": ["Aadhaar Card", "Ration Card", "Income Certificate", "Mobile Number", "Recent Photo"],
+    "benefit": "Cashless treatment at empaneled hospitals."
+  },
+  {
+    "id": "state-bpl",
+    "name": "State Health Assurance Scheme",
+    "shortDescription": "State-level medical assistance for BPL families and low-income households.",
+    "documents": ["BPL Card", "Aadhaar Card", "Residence Proof", "Doctor Referral Letter"],
+    "benefit": "Free or subsidized treatment in selected hospitals."
+  },
+  {
+    "id": "labour-card",
+    "name": "Labour Welfare Medical Support",
+    "shortDescription": "Medical assistance for registered labour card holders and their dependents.",
+    "documents": ["Labour Card", "Aadhaar Card", "Bank Passbook", "Hospital Estimate"],
+    "benefit": "Financial help for hospitalization and surgery."
+  },
+  {
+    "id": "senior-care",
+    "name": "Senior Citizen Health Support",
+    "shortDescription": "Support for elderly citizens from low-income families.",
+    "documents": ["Aadhaar Card", "Age Proof", "Income Certificate", "Address Proof"],
+    "benefit": "Priority guidance and subsidized treatment."
+  }
+]

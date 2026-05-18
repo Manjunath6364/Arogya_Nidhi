@@ -1,0 +1,32 @@
+[
+  {
+    "name": "District Government Hospital",
+    "district": "Bengaluru",
+    "schemes": ["Ayushman Bharat PM-JAY", "State Health Assurance Scheme"],
+    "phone": "080-22223333"
+  },
+  {
+    "name": "Community Health Centre",
+    "district": "Tumakuru",
+    "schemes": ["State Health Assurance Scheme", "Senior Citizen Health Support"],
+    "phone": "0816-224455"
+  },
+  {
+    "name": "Janaseva Multi Speciality Hospital",
+    "district": "Mysuru",
+    "schemes": ["Ayushman Bharat PM-JAY", "Labour Welfare Medical Support"],
+    "phone": "0821-2456789"
+  },
+  {
+    "name": "Taluk General Hospital",
+    "district": "Mandya",
+    "schemes": ["State Health Assurance Scheme", "Labour Welfare Medical Support"],
+    "phone": "08232-223344"
+  },
+  {
+    "name": "Rural Medical Centre",
+    "district": "Kolar",
+    "schemes": ["Ayushman Bharat PM-JAY", "Senior Citizen Health Support"],
+    "phone": "08152-234567"
+  }
+]
