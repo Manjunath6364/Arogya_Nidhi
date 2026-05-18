@@ -18,15 +18,6 @@ Arogya Nidhi is a simple Android mobile app that helps rural families check elig
 - Android SDK
 - JSON assets for local data storage
 
-## How To Run
-
-1. Install Android Studio from https://developer.android.com/studio
-2. Open Android Studio.
-3. Click `Open`.
-4. Select this folder: `ArogyaNidhi`.
-5. Wait for Gradle sync to finish.
-6. Click `Run`.
-7. Select an emulator or connect an Android phone with USB debugging enabled.
 
 ## Project Flow
 
@@ -43,17 +34,5 @@ Arogya Nidhi is a simple Android mobile app that helps rural families check elig
 - Labour card holder: eligible for Labour Welfare Medical Support
 - Senior citizen with income below Rs. 2,50,000: eligible for Senior Citizen Health Support
 
-## GitHub Push Commands
 
-Run these commands inside the `ArogyaNidhi` folder:
 
-```bash
-git init
-git add .
-git commit -m "Initial Arogya Nidhi Android app"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/ArogyaNidhi.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your GitHub username.
